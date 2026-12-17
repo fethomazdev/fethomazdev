@@ -1,16 +1,17 @@
-## Hi there 👋
+### Hello there 👋
 
-<!--
-**fethomazdev/fethomazdev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+**A Software Developer by day ☀️ and a side-project builder by night 🌙**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Full-Stack Developer working on accounting and fiscal workflows;  
+Studying Systems Analysis and Development (ADS).
+
+- ⚙️ I use daily: `TypeScript`, `React`, `Next.js`, `PostgreSQL`, `Prisma`, `Docker`
+- 🌐 Website & Portfolio: [fethomaz.dev](https://fethomaz.dev)
+- 🧠 Exploring: **AI dev workflows**, **cloud infra**, and **fullstack architecture**
+
+---
+
+- ✉️ [contato@fethomaz.dev](mailto:contato@fethomaz.dev)
+- 💼 [linkedin.com/in/fethomaz](https://linkedin.com/in/fethomaz)
