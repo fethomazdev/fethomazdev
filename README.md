@@ -8,8 +8,8 @@ Full-Stack Developer working on accounting and fiscal workflows;
 Studying Systems Analysis and Development (ADS).
 
 - ⚙️ I use daily: `TypeScript`, `React`, `Next.js`, `PostgreSQL`, `Prisma`, `Docker`
-- 🌐 Website & Portfolio: [fethomaz.dev](https://fethomaz.dev)
 - 🧠 Exploring: **AI dev workflows**, **cloud infra**, and **fullstack architecture**
+- 🌐 Website & Portfolio: [fethomaz.dev](https://fethomaz.dev)
 
 ---
 
